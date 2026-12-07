@@ -1,0 +1,14 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "gtk",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "gtk",
+   "copy": false,
+   "configFile": "lakefile.lean"}],
+ "name": "LeanRefs",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

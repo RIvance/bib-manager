@@ -1,0 +1,19 @@
+name = "LeanRefs"
+version = "0.1.0"
+defaultTargets = ["leanrefs"]
+moreLinkArgs = ["native/build/librefs.a", "native/biblatex/target/release/libtinyrefs_biblatex.a", "-lgtk-4", "-lgio-2.0", "-lgobject-2.0", "-lglib-2.0", "-lsqlite3", "-ldl", "-lpthread", "-lm"]
+
+[[require]]
+name = "gtk"
+path = "gtk"
+
+[[lean_lib]]
+name = "Refs"
+
+[[lean_exe]]
+name = "leanrefs"
+root = "Main"
+
+[[lean_exe]]
+name = "checks"
+root = "Checks"

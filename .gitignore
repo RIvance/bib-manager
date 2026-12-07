@@ -1,0 +1,7 @@
+.lake/
+/native/build/
+/native/biblatex/target/
+/gtk/native/*.h.hash
+/result
+/result-*
+.DS_Store
